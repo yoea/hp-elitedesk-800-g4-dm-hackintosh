@@ -69,13 +69,17 @@
 - 随航 Sidecar
 - Apple Watch 解锁
 - iPhone 镜像 iPhone Mirroring
-- AirPlay 接收端（把 iPhone/Mac 投到本机）
+
+### AirPlay 音频接收（可用）
+
+实测 iPhone 播放音乐、刷抖音时，可在音频输出中选择本机 Mac mini 作为 AirPlay 输出设备，声音正常播放；**延迟约 4 秒**。因此 AirPlay 音频接收端是**可用**的（不需要 AWDL）。
 
 说明：
 
-- **从 Mac 发送 AirPlay** 到 Apple TV / HomePod 走局域网，通常可用，与 AWDL 无直接关系。
+- **从 Mac 发送 AirPlay** 到 Apple TV / HomePod 走局域网，同样可用。
+- AirPlay 视频镜像/投屏到本机未经完整测试；至少音频接收正常。
 - 增加天线只能提升信号质量，**无法补齐 AWDL**。
-- 如确实需要 Continuity，可考虑更换 macOS 原生支持的 Broadcom 无线网卡（如 M.2 2230 的 BCM94360NG 一类），换卡后通常不再需要 AirportItlwm 与 Intel 蓝牙三件套；购买前请确认插槽、天线接口与 macOS 版本兼容性。
+- 如确实需要 AirDrop/Handoff/Universal Control 等 Continuity 功能，可考虑更换 macOS 原生支持的 Broadcom 无线网卡（如 M.2 2230 的 BCM94360NG 一类），换卡后通常不再需要 AirportItlwm 与 Intel 蓝牙三件套；购买前请确认插槽、天线接口与 macOS 版本兼容性。
 
 ## 6. 已知事件：关闭「专用 Wi-Fi 地址」后蓝牙无法打开
 

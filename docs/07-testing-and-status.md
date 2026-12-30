@@ -44,6 +44,7 @@ kextstat | grep -iE 'Lilu|VirtualSMC|SimpleHDA|AirportItlwm|itlwm|AppleALC|Intel
 - 延迟：网关约 1.5 ms / 外网约 18.7 ms，均 0% 丢包。
 - 蓝牙：LMP 5.1，AirPods Pro 已连接，RSSI 约 -56 ~ -64 dBm，A2DP/HFP/AACP 正常。
 - Siri：连接 AirPods Pro 时可唤醒并正确回答天气。
+- AirPlay 接收：iPhone 音乐/抖音可输出到本机，延迟约 4 秒。
 
 ## 4. 音频
 

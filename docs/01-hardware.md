@@ -65,6 +65,7 @@
 | 有线网络 | ✅ | I219LM7 千兆 |
 | Wi-Fi | ✅ | 5 GHz 160 MHz，实测 1732 Mbps、RSSI -38 dBm |
 | 蓝牙音频 / HID | ✅ | AirPods Pro 播放、电量显示、麦克风正常 |
+| AirPlay 音频接收 | ✅ | iPhone 音乐/抖音等可把声音输出到本机，延迟约 4 秒 |
 | AirDrop / Handoff / Universal Control / Sidecar | ❌ | 无 AWDL 接口，Intel Wi-Fi 驱动不支持 |
 | DRM 流媒体（Apple TV+、Netflix 等） | ⚠️ | 黑苹果核显通常不可用，未作为目标 |
 | iMessage / iCloud | ⚠️ | 可用性依赖 SMBIOS 与硬件 UUID 一致性，见 `06-known-issues.md` |

@@ -29,6 +29,7 @@
 | 有线网络 | ✅ | IntelMausiEthernet |
 | Wi-Fi | ✅ | AirportItlwm；实测 5 GHz 160 MHz，双天线 2×2 |
 | 蓝牙 / AirPods Pro | ✅ | 音频、电量、麦克风正常；拔网线瞬间可能短暂卡顿 |
+| AirPlay 音频接收（隔空播放） | ✅ | iPhone 音乐/抖音等可输出到本机，延迟约 4 秒 |
 | 隔空投送 / 接力 / 通用控制 | ❌ | Intel 网卡无 AWDL，属于硬件/驱动限制 |
 
 更详细的验证记录与限制见 [`docs/07-testing-and-status.md`](docs/07-testing-and-status.md)。

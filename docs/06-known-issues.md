@@ -30,6 +30,10 @@
 
 Intel AC9560 + AirportItlwm 没有 AWDL 接口，属于硬件与驱动限制，无法通过改配置解决。详见 [`05-wireless-bluetooth.md`](05-wireless-bluetooth.md)。
 
+### AirPlay 音频接收延迟约 4 秒
+
+iPhone 音乐、抖音等 AirPlay 到本机可正常出声，但延迟约 4 秒。这是当前 Intel 无线方案/接收端的延迟表现，适合听歌、背景音频，不适合对嘴型或实时操作；详见 `05-wireless-bluetooth.md` 第 5 节。
+
 ### 拔网线后 AirPods 短暂卡顿
 
 网络默认路由切换瞬间的 A2DP 抖动。切换输出设备恢复，或在路由器/网络设置上微调；详见 `05-wireless-bluetooth.md` 第 7 节。
