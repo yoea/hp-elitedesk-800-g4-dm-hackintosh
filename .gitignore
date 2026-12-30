@@ -1,0 +1,14 @@
+# macOS / filesystem metadata
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+
+# Logs and local backups
+*.log
+*.bak
+*.local
+*.personal.plist
+EFI/OC/config.local.plist
