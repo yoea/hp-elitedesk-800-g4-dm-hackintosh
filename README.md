@@ -57,7 +57,9 @@
 ├── docs/
 │   └── 黑苹果完整配置指南.md   # 完整技术文档（单文件中文版）
 ├── scripts/
-│   └── check-privacy.sh       # 提交前检查 config 是否仍为占位符
+│   └── check-privacy.sh       # 检查 config 是否仍为占位符
+├── .github/workflows/         # 隐私检查与自动发 Release
+├── .gitattributes
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -74,9 +76,15 @@
 ## 隐私与安全
 
 - 仓库不含三码（序列号 / MLB / UUID / ROM）、真实 MAC 地址、Apple ID、Wi-Fi 名称、IP、用户名或 SSH 信息。
-- 提交前可运行 `./scripts/check-privacy.sh` 自查。
+- 可运行 `./scripts/check-privacy.sh` 自查（push / PR 时也会自动执行）。
 - 使用黑苹果 EFI 有风险，请先备份数据与原有 EFI；本项目不对任何数据丢失或 Apple 服务异常负责。
 
 ## 致谢
 
-感谢 OpenCore / Acidanthera 团队，OpenIntelWireless（AirportItlwm、itlwm、IntelBluetoothFirmware、IntelBTPatcher），SimpleHDA 作者，以及 Lilu、VirtualSMC、WhateverGreen、AppleALC、IntelMausiEthernet、NVMeFix、RestrictEvents、FeatureUnlock、USBPorts 等项目的维护者。各第三方组件的版权与许可归其原作者所有。
+感谢 OpenCore / Acidanthera 团队，OpenIntelWireless（AirportItlwm、IntelBluetoothFirmware、IntelBTPatcher），SimpleHDA 作者，以及 Lilu、VirtualSMC、WhateverGreen、IntelMausiEthernet、NVMeFix、RestrictEvents、FeatureUnlock、USBPorts 等项目的维护者。
+
+`EFI/` 中包含的 OpenCore、kext、驱动、主题与工具等第三方组件归各自作者所有，遵循其各自的许可协议；本仓库的 MIT 许可仅适用于本仓库原创的配置与文档。
+
+## 发布
+
+推送 `v*` 标签（如 `git tag v1.0.0 && git push origin v1.0.0`）会自动运行隐私检查并打包 `EFI/` 发布为 Release；也可在 Actions 页面手动触发 `Release`。

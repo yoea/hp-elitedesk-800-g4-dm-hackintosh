@@ -8,7 +8,7 @@ if [ ! -f EFI/OC/config.plist ]; then
   exit 1
 fi
 
-/usr/bin/python3 - <<'PY'
+python3 - <<'PY'
 import plistlib, re, pathlib, sys
 
 errors = []
