@@ -32,7 +32,7 @@
 | AirPlay 音频接收（隔空播放） | ✅ | iPhone 音乐/抖音等可输出到本机，延迟约 4 秒 |
 | 隔空投送 / 接力 / 通用控制 | ❌ | Intel 网卡无 AWDL，属于硬件/驱动限制 |
 
-更详细的验证记录与限制见 [`docs/07-testing-and-status.md`](docs/07-testing-and-status.md)。
+更详细的验证记录、配置说明与限制见 [`docs/黑苹果完整配置指南.md`](docs/黑苹果完整配置指南.md)。
 
 ## 快速开始
 
@@ -45,24 +45,17 @@
 
 2. **备份现有 EFI**，然后把本仓库的 `EFI/` 目录完整复制到 ESP 分区（FAT32，即 `diskutil list` 中的 EFI 分区）根目录。
 
-3. **BIOS 设置**（参考 [`docs/03-install-and-bios.md`](docs/03-install-and-bios.md)）：UEFI 启动、关闭 Secure Boot、关闭 Fast Boot、关闭 VT-d、SATA AHCI、关闭 CSM。
+3. **BIOS 设置**（参考 [`docs/黑苹果完整配置指南.md`](docs/黑苹果完整配置指南.md)）：UEFI 启动、关闭 Secure Boot、关闭 Fast Boot、关闭 VT-d、SATA AHCI、关闭 CSM。
 
-4. 重启并选择 OpenCore 引导。首次使用新 SMBIOS 可能需要清一次 NVRAM（OpenCore 启动菜单中的 `Reset NVRAM`）。
+4. 重启并从 OpenCore 启动菜单选择正确的 macOS 启动项（注意不要选错启动项，否则可能黑屏或回到引导界面）；正常情况下不需要清理 NVRAM。只有更换 SMBIOS 后登录 Apple 服务异常时，才考虑在 OpenCore 菜单执行 `Reset NVRAM`。
 
 ## 目录结构
 
 ```text
 .
 ├── EFI/                       # OpenCore 引导文件（config.plist 已脱敏）
-├── docs/                      # 详细技术文档
-│   ├── 01-hardware.md         # 硬件清单与兼容性
-│   ├── 02-software-and-efi.md # OpenCore 配置、kext、ACPI、DeviceProperties
-│   ├── 03-install-and-bios.md # BIOS 建议与安装步骤
-│   ├── 04-audio.md            # SimpleHDA 音频方案与限制
-│   ├── 05-wireless-bluetooth.md # Intel AC9560 Wi-Fi / 蓝牙说明
-│   ├── 06-known-issues.md     # 已知问题与排查
-│   ├── 07-testing-and-status.md # 验证方法、完成度评估
-│   └── 08-changelog.md        # 变更记录
+├── docs/
+│   └── 黑苹果完整配置指南.md   # 完整技术文档（单文件中文版）
 ├── scripts/
 │   └── check-privacy.sh       # 提交前检查 config 是否仍为占位符
 ├── .gitignore
